@@ -1624,6 +1624,7 @@ const App: React.FC = () => {
           title="API 발급 가이드 - 유튜브 롱폼 이미지 생성기"
           description="Google Gemini API 키 발급 방법을 단계별로 안내합니다. 무료로 유튜브 콘텐츠용 AI 이미지를 생성하세요."
           url="https://YOUR-DOMAIN.com/api_발급_가이드"
+        />
         <UserGuide
           onBack={() => {
             setCurrentView("main");
